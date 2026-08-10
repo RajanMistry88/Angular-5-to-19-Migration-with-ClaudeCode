@@ -1,7 +1,7 @@
 # Complete Angular 5 → 19 Upgrade Guide
 
 **Project:** Angular 5 Tutorials (CRUD + ASP.NET WebAPI)  
-**Upgraded by:** Rajan Mistry
+**Upgraded by:** Rajan Misty                   
 **Date:** 2026-07-01  
 **From:** Angular 5.x, Node 8.x, TypeScript 2.4  
 **To:** Angular 19.2.x, Node 24.x, TypeScript 5.6
